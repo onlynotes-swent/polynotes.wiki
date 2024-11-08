@@ -1,4 +1,4 @@
-# Welcome to the OnlyNotes Wiki !
+# Welcome to the OnlyNotes Wiki
 ## **Overview**
 OnlyNotes is a powerful and intuitive app designed to streamline the process of creating, sharing, and reviewing notes. Whether you're a student, educator, or professional, OnlyNotes offers a suite of features to enhance your note-taking and study experience.  
 ## **Key Features**
