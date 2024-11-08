@@ -1,10 +1,9 @@
 # Project Documentation
-## Overview
 This page provides links to essential documents and resources related to the OnlyNotes project. Here, you can find our Scrum process documents, architecture diagram, and Figma project.  
 
 ## Scrum Process Documents
 ### Scrum Board
-Our scrum board is linked with our repository under [Projects](https://github.com/onlynotes-swent/onlynotes/projects?query=is%3Aopen) and can be found here: [Scrum Board](https://github.com/orgs/onlynotes-swent/projects/1)
+Our scrum board is linked with our [repository](https://github.com/onlynotes-swent/onlynotes)   under [Projects](https://github.com/onlynotes-swent/onlynotes/projects?query=is%3Aopen) and can be found here: [Scrum Board](https://github.com/orgs/onlynotes-swent/projects/1)
 
 ### Standups
 Our daily standup notes are documented in the following Google Sheet: [Standup Notes](https://docs.google.com/spreadsheets/d/19qxpiARRtJbPs3XmKgSLGzoSk8wpoaCwx-zb7iCt9oQ/edit?usp=sharing)
@@ -20,6 +19,6 @@ Our Figma project, which includes the design and UI/UX elements of the OnlyNotes
 
 ## Additional Resources
 For more information, please refer to the following resources:  
-[Main Repository](https://github.com/onlynotes-swent/onlynotes)
+[Main Repository](https://github.com/onlynotes-swent/onlynotes)  
 [Issue Tracker](https://github.com/onlynotes-swent/onlynotes/issues)
 
