@@ -20,5 +20,5 @@ OnlyNotes is designed for:
 - **Engage with the Community**: Rate and comment on notes, follow other users, and build your network.
 ## **Contributing**
 - We welcome contributions from the community! Whether it's reporting bugs, suggesting new features, or contributing code, your help is appreciated. Check out our Contributing Guide to get started.  
-Support
+## **Contact**  
 If you have any questions or need assistance, please visit our Support Page or contact us at onlynotesepfl@gmail.com.
