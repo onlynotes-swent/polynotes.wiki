@@ -19,6 +19,7 @@ Our Figma project, which includes the design and UI/UX elements of the OnlyNotes
 
 ## Additional Resources
 For more information, please refer to the following resources:  
-[Main Repository](https://github.com/onlynotes-swent/onlynotes)  
-[Issue Tracker](https://github.com/onlynotes-swent/onlynotes/issues)
+- [Main Repository](https://github.com/onlynotes-swent/onlynotes)  
+- [Issue Tracker](https://github.com/onlynotes-swent/onlynotes/issues)  
+- [Team Drive](https://drive.google.com/drive/folders/1Z_0MuY4JhpFN-IeMG6ytGRAj3sbTMDrl?usp=drive_link)
 
