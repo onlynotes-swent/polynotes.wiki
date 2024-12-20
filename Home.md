@@ -4,7 +4,6 @@ OnlyNotes is a powerful and intuitive app designed to streamline the process of 
 ## **Key Features**
 - **Note Sharing**: Share your notes with the entire OnlyNotes community. Users can rate and comment on notes, helping to highlight the most useful and high-quality content.
 - **AI-Powered Flashcards**: Automatically generate flashcards from your notes using advanced AI algorithms. This feature saves time and helps you focus on studying rather than creating study aids.
-- **User Ratings**: Rate notes shared by others to help surface the best content. High-rated notes are more visible, ensuring that quality material is easily accessible.
 - **Profile Management**: Create and manage your user profile, follow other users, and build a network of note-sharing peers.
 - **Search and Navigation**: Easily search for notes and flashcards on specific topics or by specific users. Navigate through different sections of the app with ease.
 ## **Target Audience**
